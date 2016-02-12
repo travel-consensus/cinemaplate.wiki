@@ -21,3 +21,5 @@ returns:
   "summary":"Based on the comic strip by Aaron McGruder, this satirical animated series follows the socially     conscious misadventures of Huey Freeman, a preternaturally smart 10-year-old who relocates from inner-city Chicago to the suburbs.",
   "poster":"http:\/\/netflixroulette.net\/api\/posters\/70153391.jpg","mediatype":1,"runtime":"20 min"
 }
+
+Docs: http://netflixroulette.net/api/
