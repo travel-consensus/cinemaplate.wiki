@@ -1,3 +1,4 @@
 Welcome to the cinemaplate wiki!
 
-[placeholder for yelp api documentation](#)
+# Setup
+[Accessing Node Yelp API](https://github.com/nodedoubt/cinemaplate/wiki/Accessing-Node-Yelp-API)
