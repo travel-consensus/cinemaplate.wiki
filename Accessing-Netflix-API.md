@@ -22,4 +22,6 @@ returns:
   "poster":"http:\/\/netflixroulette.net\/api\/posters\/70153391.jpg","mediatype":1,"runtime":"20 min"
 }
 
-Docs: http://netflixroulette.net/api/
+Docs: 
+  - http://netflixroulette.net/api/
+  - https://www.npmjs.com/package/netflix-roulette
