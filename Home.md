@@ -3,8 +3,8 @@ Welcome to the cinemaplate wiki!
 # Setup
 [Accessing Node Yelp API](https://github.com/nodedoubt/cinemaplate/wiki/Accessing-Node-Yelp-API)
 
-[Placeholder for Accessing OMDB API](#)
+[Accessing OMDB API](https://github.com/nodedoubt/cinemaplate/wiki/Accessing-OMDB-API)
 
-[Placeholder for Accessing Netflix Unofficial API](#)
+[Accessing Netflix Unofficial API](https://github.com/nodedoubt/cinemaplate/wiki/Accessing-Netflix-API)
 
 ***
