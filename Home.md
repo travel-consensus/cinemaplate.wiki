@@ -7,4 +7,6 @@ Welcome to the cinemaplate wiki!
 
 [Accessing Netflix Unofficial API](https://github.com/nodedoubt/cinemaplate/wiki/Accessing-Netflix-API)
 
+[Git Workflow](https://github.com/nodedoubt/cinemaplate/blob/master/_CONTRIBUTING.md)
+
 ***
