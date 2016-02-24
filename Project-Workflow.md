@@ -34,7 +34,9 @@ This automatically moves to "Needs Review" in Waffle.
 
 When your branch has been reviewed and merged, it will automatically move to "Done" in Waffle.
 
-### 5. (If you didn't read the article, read the article. If you didn't read the steps above, read the steps above.) After that -- tl;dr: If you follow these naming conventions, you almost never need to actually change anything directly on Waffle. It should take care of itself. 
+### 5. (If you didn't read the article, read the article. If you didn't read the steps above, read the steps above.) 
+
+After that -- tl;dr: If you follow these naming conventions, you almost never need to actually change anything directly on Waffle. It should take care of itself. 
 
 ## Team communication
 
