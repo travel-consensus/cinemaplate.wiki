@@ -54,7 +54,7 @@ At the beginning of each work session (called "hacking" on the MKS30 calendar) w
 All project conversations and decisions should be documented:
 
 1. Slack: For general project communication.
-2. GitHub Issues: Notes and comments directly related to your work on an [issue](https://github.com/travel-consensus/cinemaplate/issues) -- implementation, blockers faced, etc. Err on overcommunicating here.
+2. [GitHub Issues](https://github.com/travel-consensus/cinemaplate/issues): Notes and comments directly related to your work on an issue -- implementation, blockers faced, etc. Err on overcommunicating here.
 3. [Waffle.io](https://waffle.io/travel-consensus/cinemaplate): For a general overview of the state of the project. As stated above, you should not generally have to specifically change anything on Waffle, in order for it to update appropriately.
 
 During each standup, I will document anything related to these issues that isn't yet documented.
