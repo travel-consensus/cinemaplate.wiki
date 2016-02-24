@@ -42,7 +42,7 @@ After that -- tl;dr: If you follow these naming conventions, you almost never ne
 
 ### Standups
 
-At the beginning of each work session ("hacking" on the MKS30 calendar) we will have a 5 minute standup. This is abnormal, but helpful given the extremely short project length. A standup consists of:
+At the beginning of each work session (called "hacking" on the MKS30 calendar) we will have a 5-10 minute standup (10 min max). This is abnormally frequent, but helpful given the extremely short project length. A standup consists of:
 
 1. Status on your current workload.
 2. What blockers you are facing (if any).
