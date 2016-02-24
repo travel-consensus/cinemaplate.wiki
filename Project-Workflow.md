@@ -24,6 +24,8 @@ When this is done, Waffle automatically moves the issue to "in progress".
 
 ### 3. Issue a pull request
 
+**Note**: It looks like when you create a pull request it defaults to making the pull request to the original nodedoubt/cinemaplate repo we forked from. Please ensure that the pull request is actually being made to **travel-consensus/cinemaplate master**.
+
 When you issue a pull request, name the pull request:
 
 "closes #1"
