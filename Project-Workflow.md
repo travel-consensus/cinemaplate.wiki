@@ -6,7 +6,7 @@ We'll be using Waffle.io to manage our project. [Access the waffle.io board](htt
 
 The tool allows you to automatically interact with it via regular GitHub work. Please fully read and reference this [documented Waffle.io workflow](https://github.com/waffleio/waffle.io/wiki/Recommended-Workflow-Using-Pull-Requests-&-Automatic-Work-Tracking).
 
-The short reference version:
+The short reference version (_for reference after reading the above article_):
 
 ### 1. One issue = one branch.
 
