@@ -1,6 +1,8 @@
 - Lock movie or restaurant option, and continue cycling for new options of other kind.
 - Search area expanded outside of Austin
 - Smart zip code autocomplete
+  - Auto-locate based on IP address
+  - Auto-complete address
 - In-site trailer viewing experience
 - In-site ordering and menu previewing experience
 - Facebook share
