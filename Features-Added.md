@@ -7,3 +7,4 @@
 - In-site ordering and menu previewing experience
 - Facebook share
 - Onclick view larger movie poster
+- Messaging to user when Eat24 delivery options are not available in their searched area.
