@@ -1,0 +1,7 @@
+- Lock movie or restaurant option, and continue cycling for new options of other kind.
+- Search area expanded outside of Austin
+- Smart zip code autocomplete
+- In-site trailer viewing experience
+- In-site ordering and menu previewing experience
+- Facebook share
+- Onclick view larger movie poster
