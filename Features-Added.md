@@ -2,9 +2,11 @@
 - Search area expanded outside of Austin
 - Smart zip code autocomplete
   - Auto-locate based on IP address
-  - Auto-complete address
+  - Auto-complete address on user-input
 - In-site trailer viewing experience
 - In-site ordering and menu previewing experience
 - Facebook share
 - Onclick view larger movie poster
-- Messaging to user when Eat24 delivery options are not available in their searched area.
+- 'Read more' toggle for longer movie descriptions
+- Messaging to user when Eat24 delivery options are not available in their searched
+- Center title, genre, and rating of restaurant and movie options
